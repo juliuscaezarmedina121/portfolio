@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Julius Caezar A. Medina | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div id="progress"></div>
+    <div class="wrap bar">
+      <a class="name" href="#home">Julius Medina</a>
+      <div class="controls">
+        <button type="button" id="theme">Dark mode</button>
+        <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
+      <nav id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro" id="home">
+      <div class="wrap intro-grid">
+        <div>
+          <h1>Julius Caezar A. Medina</h1>
+          <p class="role">IT Student and <span id="typed">Aspiring Web Developer</span></p>
+          <p>Hi! I am an IT student from Jones, Isabela. I am still learning how to build websites, and this page is where I keep the projects I have worked on so far.</p>
+          <p class="actions">
+            <a class="button" href="#projects">See my projects</a>
+            <a class="button outline" href="#contact">Contact me</a>
+          </p>
+        </div>
+        <div class="photo" id="photo">
+          <img class="profile" src="images/profile.jpg" alt="Julius Caezar A. Medina wearing a barong">
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p>I am studying Information Technology at Isabela State University, Jones Campus. I am a beginner in web development, and I am currently practicing HTML, CSS, JavaScript, PHP, and MySQL through my school projects.</p>
+        <p>I learn best by actually building things. When something does not work, I take it as a chance to understand the code better. My goal is to keep improving and become a web developer someday.</p>
+        <p>Outside of school, my hobbies include volleyball and basketball.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills and tools</h2>
+        <p>Click a highlighted skill to see which projects use it.</p>
+        <dl>
+          <div><dt>Web</dt><dd><button type="button" class="chip" data-skill="HTML" aria-pressed="false">HTML</button><button type="button" class="chip" data-skill="CSS" aria-pressed="false">CSS</button><button type="button" class="chip" data-skill="JavaScript" aria-pressed="false">JavaScript</button><button type="button" class="chip" data-skill="PHP" aria-pressed="false">PHP</button></dd></div>
+          <div><dt>Database</dt><dd><button type="button" class="chip" data-skill="MySQL" aria-pressed="false">MySQL</button></dd></div>
+          <div><dt>Networking</dt><dd><span class="tag">Cisco Packet Tracer</span></dd></div>
+          <div><dt>Tools</dt><dd><span class="tag">VS Code</span><span class="tag">XAMPP</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p id="filter-note" hidden><span id="filter-text" aria-live="polite"></span> <button type="button" id="clear">Show all projects</button></p>
+
+        <article class="project" data-skills="HTML CSS JavaScript PHP MySQL">
+          <div class="shot"><img class="zoom" src="images/sportsphere.jpg" alt="SportSphere welcome page"></div>
+          <div>
+            <h3>SportSphere</h3>
+            <p>An online shop for sports balls, made as a school project. Visitors can browse the products, and they can create an account to add items to the cart and check out.</p>
+            <p class="tech">Built with HTML, CSS, JavaScript, PHP, and MySQL</p>
+            <a href="https://sportsphere.x10.mx/" target="_blank" rel="noopener">Visit the website</a>
+          </div>
+        </article>
+
+        <article class="project flip" data-skills="CSS PHP">
+          <div class="shot"><img class="zoom" src="images/sems.jpg" alt="ISU-Jones Campus SEMS home page"></div>
+          <div>
+            <h3>ISU-Jones Campus SEMS</h3>
+            <p>A Student Event Management System for our campus. It has pages for information about the system, campus events, the school location, and contact details.</p>
+            <p class="tech">Built with PHP and CSS</p>
+          </div>
+        </article>
+
+        <article class="project no-image" data-skills="">
+          <div>
+            <h3>Papaya Fruit Disease Detection Model</h3>
+            <p>A team project that uses machine learning to detect diseases in papaya fruit.</p>
+            <a href="https://andreisalvadorramos-cpu.github.io/" target="_blank" rel="noopener">View the project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap edu-grid">
+        <div>
+          <h2>Education</h2>
+          <h3>Isabela State University, Jones Campus</h3>
+          <p>Bachelor of Science in Information Technology, 3rd year</p>
+          <h3>SPGBHS - Main</h3>
+          <p>Senior High School, General Academic Strand<br>Graduated with High Honors</p>
+        </div>
+        <img src="images/graduation.jpg" alt="Graduation photo of Julius">
+      </div>
+    </section>
+
+    <section id="certificates">
+      <div class="wrap">
+        <h2>Certificates</h2>
+        <p>Click a certificate to view it larger.</p>
+        <div class="certs">
+          <figure>
+            <img class="zoom" src="images/cert-datascience.jpg" alt="Certificate of Participation, Data Science Analytics for Information Technology">
+            <figcaption><strong>Data Science Analytics for Information Technology</strong><br>Seminar at ISU Jones Campus, November 6, 2026</figcaption>
+          </figure>
+          <figure>
+            <img class="zoom" src="images/cert-ai.jpg" alt="Certificate of Completion, Introduction to AI Literacy and Responsible Use">
+            <figcaption><strong>Introduction to AI Literacy and Responsible Use</strong><br>Micro-credential course, issued September 21, 2026</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>You can reach me through any of these.</p>
+        <ul>
+          <li>Email: <a href="mailto:juliuscaezarmedina08@gmail.com">juliuscaezarmedina08@gmail.com</a> <button type="button" id="copy" data-email="juliuscaezarmedina08@gmail.com">Copy email</button></li>
+          <li>Phone: <a href="tel:+639364212069">0936-421-2069</a></li>
+          <li>GitHub: <a href="https://github.com/juliuscaezarmedina121" target="_blank" rel="noopener">juliuscaezarmedina121</a></li>
+          <li>Facebook: <a href="https://www.facebook.com/share/1Hsai7t3Wz/" target="_blank" rel="noopener">My Facebook profile</a></li>
+          <li>Location: Jones, Isabela</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Julius Caezar A. Medina</div>
+  </footer>
+
+  <a id="top" href="#home">Back to top</a>
+
+  <dialog id="viewer">
+    <div class="viewer-bar">
+      <button type="button" id="prev">Previous</button>
+      <button type="button" id="next">Next</button>
+      <button type="button" id="close">Close</button>
+    </div>
+    <img id="viewer-img" src="images/profile.jpg" alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
