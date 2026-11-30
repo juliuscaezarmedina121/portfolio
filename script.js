@@ -46,7 +46,7 @@ window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
 if (!reduced) {
-  const words = ["Aspiring Web Developer", "PHP and MySQL Learner", "Volleyball and Basketball Fan"];
+  const words = ["Aspiring Web Developer", "PHP and MySQL Learner", "Volleyball Fan"];
   let word = 0;
   let length = words[0].length;
   let deleting = true;
